@@ -191,7 +191,8 @@ module Asn = struct
 
   let projections_of asn =
     let c = Asn.codec Asn.der asn in
-    (decode_strict c, Asn.encode c)
+    let c_ber = Asn.codec Asn.ber asn in
+    (decode_strict c_ber, Asn.encode c)
 
   let data =
     let f (path, value) =
