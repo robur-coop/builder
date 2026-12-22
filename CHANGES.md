@@ -1,3 +1,12 @@
+# v0.4.1 (2026-12-22)
+
+* update to uuidm 0.9.9 (#55 @reynir)
+* don't catch Lwt.Canceled in read (#53 @reynir)
+* drop one message, not all (#54 @reynir)
+* FreeBSD packaging: pass -t to pkg create (@hannesm)
+* update to asn1-combinators 0.4.0 (#58 @hannesm)
+* use BER for decoding, DER for encoding (#58 @hannesm)
+
 # v0.4.0 (2024-09-04)
 
 * improve documentation (#37 et al, fixes #27)
